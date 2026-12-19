@@ -71,7 +71,7 @@
       "path": "/goal-icons/get_this_boat_has_legs_advancement/null/icon.webp"
     }
   ],
-  "Scrape wax off of Copper Block": [
+  "Obtain \"Wax Off\" Advancement": [
     {
       "label": "Obtain \"Wax Off\" Advancement",
       "path": "/goal-icons/get_wax_off_advancement/null/icon.webp"
@@ -83,7 +83,7 @@
       "path": "/goal-icons/get_what_a_deal_advancement/null/icon.webp"
     }
   ],
-  "Wax a Copper Block": [
+  "Obtain \"Wax On\" Advancement": [
     {
       "label": "Obtain \"Wax On\" Advancement",
       "path": "/goal-icons/get_wax_on_advancement/null/icon.webp"
@@ -569,7 +569,7 @@
       "path": "/goal-icons/reach_bedrock/null/icon.webp"
     }
   ],
-  "Reach height limit in Overworld": [
+  "Reach height limit": [
     {
       "label": "Reach height limit",
       "path": "/goal-icons/reach_height_limit/null/icon.webp"
@@ -767,9 +767,9 @@
       "path": "/goal-icons/kill_husk/null/icon.webp"
     }
   ],
-  "Construct a Copper Golem": [
+  "Create a Copper Golem": [
     {
-      "label": "Construct a Copper Golem",
+      "label": "Create a Copper Golem",
       "path": "/goal-icons/construct_copper_golem/null/icon.webp"
     }
   ],
@@ -1049,7 +1049,7 @@
       "path": "/goal-icons/ride_minecart/null/icon.webp"
     }
   ],
-  "Ride Pig with Carrot on a Stick": [
+  "Use Carrot on a Stick to boost a Pig": [
     {
       "label": "Use Carrot on a Stick to boost a Pig",
       "path": "/goal-icons/ride_pig/null/icon.webp"
@@ -1475,7 +1475,7 @@
       "path": "/goal-icons/obtain_ender_chest/null/icon.webp"
     }
   ],
-  "Obtain Experience Bottle": [
+  "Obtain Bottle o' Enchanting": [
     {
       "label": "Obtain Bottle o' Enchanting",
       "path": "/goal-icons/obtain_enchant_bottle/null/icon.webp"
