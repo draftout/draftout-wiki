@@ -14,8 +14,6 @@ Play several Competitive matches to get placed and receive your rating. This usu
 
 Rating changes are larger early on while the Glicko-2 system "learns" your skill level, and they are lower as you play more matches.
 
-Since v1.18.0, rating changes are about twice as large as before. This only applies to matches played after the update.
-
 Game score (e.g. winning 13-12 vs 13-5) does NOT affect the rating change.
 
 ## Rank tiers
