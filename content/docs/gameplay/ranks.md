@@ -41,6 +41,15 @@ Glicko-2 was introduced with the v1.16.0 update and rating reset. View current s
 
 The [previous era's leaderboard](https://draftoutmc.com/leaderboard?era=1) (using Elo system) remains available for historical results. It uses the old ratings and ranks.
 
+### Inactive players
+
+Inactive players are hidden from the leaderboard and are not considered for tournaments. You count as inactive if either of these applies:
+
+- You haven't played a match in the last 7 days.
+- You played fewer than 5 matches in the last 14 days.
+
+There is no rating decay, but your rating changes will be larger for your next few matches after a period of inactivity.
+
 ## Read more
 
 - [Rating reset, new ranks, and matchmaking changes](https://discord.com/channels/1493030345048719483/1495253878751363252/1549068584268075108)
