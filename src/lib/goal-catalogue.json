@@ -725,6 +725,12 @@
       "path": "/goal-icons/kill_snow_golem_in_nether/null/icon.webp"
     }
   ],
+  "Get hit by a Snow Golem": [
+    {
+      "label": "Get hit by a Snow Golem",
+      "path": "/goal-icons/get_hit_by_snow_golem/null/icon.webp"
+    }
+  ],
   "Kill Stray": [
     {
       "label": "Kill Stray",
@@ -1143,6 +1149,18 @@
     {
       "label": "Obtain Resin Brick Wall",
       "path": "/goal-icons/obtain_resin_brick_wall/null/icon.webp"
+    }
+  ],
+  "Obtain Snow Brick Wall": [
+    {
+      "label": "Obtain Snow Brick Wall",
+      "path": "/goal-icons/obtain_snow_brick_wall/null/icon.webp"
+    }
+  ],
+  "Obtain Polished Calcite Brick Wall": [
+    {
+      "label": "Obtain Polished Calcite Brick Wall",
+      "path": "/goal-icons/obtain_polished_calcite_brick_wall/null/icon.webp"
     }
   ],
   "Obtain Smooth Basalt": [
@@ -2331,6 +2349,12 @@
     {
       "label": "Obtain \"Uh Oh\" Advancement",
       "path": "/goal-icons/ignite_tnt_sulfur_cube/null/icon.webp"
+    }
+  ],
+  "Obtain \"What Goes Around Comes Around\" Advancement": [
+    {
+      "label": "Obtain \"What Goes Around Comes Around\" Advancement",
+      "path": "/goal-icons/get_what_goes_around_comes_around_advancement/null/icon.webp"
     }
   ],
   "Die to Sulfur Cube": [

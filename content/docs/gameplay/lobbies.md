@@ -59,9 +59,17 @@ Drafted Boards are filled slightly differently with Bingo Mode:
 
 ## Creating Custom Boards
 
-Choose **Custom** and open the Board Builder. Click on squares to select goals, and right click to edit goal data (e.g. color of wool or leather armor piece). You can save Custom Boards as files to reuse or share, or load a saved board to apply it to the Lobby.
+Choose **Custom** and open the Board Builder. Click on squares to select goals, and right click to edit goal data (e.g. color of wool or leather armor piece). You can add additional challenge in the Challenges section (more info below).
+
+You can save Custom Boards as files to reuse or share, or load a saved board to apply it to the Lobby. You can also share it with the community as a [Challenge Board](/wiki/gameplay/challenges).
 
 Some goals are available in Board Builder even though they do not appear in regular games (goals which have been retired, or experimental goals). Use the [goal index](/wiki/goals) to read their completion requirements.
+
+## Challenges
+
+Each Lobby or Custom Board can optionally include Challenges. If you choose to play a Challenge Board (for the Challenge's leaderboard), the Lobby will be limited to 1 player.
+
+You can read more about Challenges [here](/wiki/gameplay/challenges).
 
 ## Spectators
 
