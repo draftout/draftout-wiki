@@ -112,14 +112,7 @@
 .wiki-repository svg:last-child {
   margin-left: auto;
 }
-.wiki-home-footer {
-  max-width: 896px;
-  margin: auto;
-  padding: 0 24px 32px;
-}
-
 .draftout-wiki #nd-page h1,
-.wiki-home-article h1,
 .wiki-not-found h1 {
   font: 400 36px/1.25 var(--do-font-display);
   letter-spacing: 0;
@@ -379,10 +372,10 @@
   .draftout-wiki #nd-docs-layout {
     --fd-header-height: 66px;
   }
-  .draftout-wiki[data-home="false"] > .wiki-sections {
+  .draftout-wiki > .wiki-sections {
     display: none;
   }
-  .draftout-wiki[data-home="false"] .wiki-layout {
+  .draftout-wiki .wiki-layout {
     --fd-banner-height: var(--wiki-header-height, 0px);
     min-height: calc(100svh - var(--wiki-header-height, 0px));
   }
@@ -430,8 +423,7 @@
   .wiki-sections .game-button:active {
     background: var(--do-chrome);
   }
-  .draftout-wiki #nd-page h1,
-  .wiki-home-article h1 {
+  .draftout-wiki #nd-page h1 {
     font-size: 30px;
   }
 }

@@ -5,13 +5,11 @@ import { Suspense, createContext, use, useEffect, useMemo, type ComponentProps }
 import { useFumadocsLoader } from "fumadocs-core/source/client";
 import { DocsLayout } from "fumadocs-ui/layouts/docs";
 import { DocsBody, DocsDescription, DocsPage, DocsTitle } from "fumadocs-ui/layouts/docs/page";
-import type * as PageTree from "fumadocs-core/page-tree";
 import type { WikiCollection } from "@/lib/wiki-source";
 import type { WikiPageData } from "@/lib/wiki-page.server";
 import { WikiNavigation, WikiRepository, WikiMobileHeader } from "./wiki-navigation";
 import { getMDXComponents } from "./mdx";
 import { GoalIndex } from "./goal-index";
-import { SectionCards } from "./section-cards";
 
 const GoalHeadingsContext = createContext<ReadonlyMap<string, string>>(new Map());
 const Heading = defaultMdxComponents.h2;
@@ -37,15 +35,13 @@ function GoalArticleHeading(props: ComponentProps<"h2">) {
 function Content({
   collection,
   data,
-  tree,
   repositoryUrl,
 }: {
   collection: WikiCollection;
   data: WikiPageData;
-  tree: PageTree.Root;
   repositoryUrl: string;
 }) {
-  const { path, goals, isHome, goalArticle } = data;
+  const { path, goals, goalArticle } = data;
   const page = collection.getPage(path);
   if (!page) throw new Error(`Unknown page: ${path}`);
   const { toc, structuredData } = use(page.load());
@@ -83,7 +79,6 @@ function Content({
           <MDX
             components={getMDXComponents({
               GoalIndex: () => <GoalIndex goals={goals} />,
-              SectionCards: () => <SectionCards tree={tree} />,
               ...(goalArticle ? { h2: GoalArticleHeading } : {}),
             })}
           />
@@ -94,11 +89,7 @@ function Content({
       </footer>
     </>
   );
-  return isHome ? (
-    <article className="wiki-home-article mx-auto flex w-full max-w-4xl flex-col gap-4 px-6 py-12 md:py-16">
-      {body}
-    </article>
-  ) : (
+  return (
     <DocsPage
       key={path}
       toc={goalToc}
@@ -135,23 +126,15 @@ export function WikiView({
   const { pageTree } = useFumadocsLoader(data);
   const content = (
     <Suspense>
-      <Content collection={collection} data={data} tree={pageTree} repositoryUrl={repositoryUrl} />
+      <Content collection={collection} data={data} repositoryUrl={repositoryUrl} />
     </Suspense>
   );
   const MobileHeader = () => <WikiMobileHeader tree={pageTree} />;
   return (
     <GoalArtworkOrigin value={goalIconOrigin}>
-      <div className="draftout-wiki" data-embedded={embedded} data-home={data.isHome}>
+      <div className="draftout-wiki" data-embedded={embedded}>
         <WikiNavigation tree={pageTree} />
         <div className="wiki-layout">
-          {data.isHome ? (
-            <>
-              {content}
-              <footer className="wiki-home-footer">
-                <WikiRepository url={repositoryUrl} />
-              </footer>
-            </>
-          ) : (
             <DocsLayout
               tree={pageTree}
               themeSwitch={{ enabled: false }}
@@ -161,7 +144,6 @@ export function WikiView({
             >
               {content}
             </DocsLayout>
-          )}
         </div>
       </div>
     </GoalArtworkOrigin>

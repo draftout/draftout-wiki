@@ -9,7 +9,6 @@ export async function loadWikiPage(source: WikiSource, slugs: string[]) {
   const goalIndex = slugs.length === 1 && slugs[0] === "goals";
   return {
     path: page.path,
-    isHome: slugs.length === 0,
     goalArticle: isGoalArticle(slugs),
     title: page.data.title,
     description: page.data.description,

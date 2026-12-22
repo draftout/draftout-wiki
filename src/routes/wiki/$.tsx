@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 import { createServerFn } from "@tanstack/react-start";
 import { docs, source } from "@/lib/source";
 import { loadWikiPage } from "@/lib/wiki-page.server";
@@ -9,6 +9,9 @@ const serverLoader = createServerFn({ method: "GET" })
   .handler(({ data }) => loadWikiPage(source, data));
 
 export const Route = createFileRoute("/wiki/$")({
+  beforeLoad: ({ params }) => {
+    if (!params._splat?.replaceAll("/", "")) throw redirect({ to: "/wiki/$", params: { _splat: "goals" } });
+  },
   loader: async ({ params }) => {
     const data = await serverLoader({ data: params._splat?.split("/").filter(Boolean) ?? [] });
     await docs.getPage(data.path)?.preload();

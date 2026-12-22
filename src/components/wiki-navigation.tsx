@@ -4,10 +4,23 @@ import { useDocsLayout } from "fumadocs-ui/layouts/docs";
 import { Link } from "@tanstack/react-router";
 import { usePathname } from "fumadocs-core/framework";
 import { useSearchContext } from "fumadocs-ui/contexts/search";
-import { Search, House, GitFork, ArrowUpRight, PanelLeft } from "lucide-react";
+import { Search, GitFork, ArrowUpRight, PanelLeft } from "lucide-react";
 import { ButtonFace } from "@/design/ButtonFace";
-import { wikiSections } from "./section-cards";
 import { WIKI_BASE_URL } from "@/lib/wiki-source";
+
+function wikiSections(tree: PageTree.Root) {
+  return tree.children.flatMap((node) =>
+    node.type === "folder" && node.root
+      ? [
+          {
+            url: `${WIKI_BASE_URL}/${node.$id}`,
+            name: node.name,
+            icon: node.icon,
+          },
+        ]
+      : [],
+  );
+}
 
 export function WikiSearch() {
   const { setOpenSearch, enabled } = useSearchContext();
@@ -27,21 +40,15 @@ export function WikiSearch() {
 }
 export function WikiNavigation({ tree, sidebar }: { tree: PageTree.Root; sidebar?: ReactNode }) {
   const pathname = usePathname();
-  const links = [
-    { url: WIKI_BASE_URL, name: "Overview", icon: <House /> },
-    ...wikiSections(tree).map(({ url, name, icon }) => ({ url, name, icon })),
-  ];
   return (
     <nav className="wiki-sections" aria-label="Wiki sections">
       <div className="wiki-section-links">
-        {links.map(({ url, name, icon }) => {
-          const home = url === WIKI_BASE_URL;
-          const active = home ? pathname.replace(/\/$/, "") === url : pathname.startsWith(url);
+        {wikiSections(tree).map(({ url, name, icon }) => {
+          const active = pathname.startsWith(url);
           return (
             <Link
               key={url}
               to={url}
-              activeOptions={{ exact: home }}
               className="game-button pixel-frame-align-content"
               data-appearance="raised"
               data-icon-layout="inline"
