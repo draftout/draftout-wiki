@@ -53,9 +53,9 @@
       "path": "/goal-icons/get_mob_kabob_advancement/null/icon.webp"
     }
   ],
-  "Obtain \"Oh Shiny\" Advancement": [
+  "Obtain \"Oooh, Shiny!\" Advancement": [
     {
-      "label": "Obtain \"Oh Shiny\" Advancement",
+      "label": "Obtain \"Oooh, Shiny!\" Advancement",
       "path": "/goal-icons/get_oh_shiny_advancement/null/icon.webp"
     }
   ],
@@ -173,7 +173,7 @@
       "path": "/goal-icons/mine_emerald_ore/null/icon.webp"
     }
   ],
-  "Mine Mob Spawner": [
+  "Mine a Spawner": [
     {
       "label": "Mine a Spawner",
       "path": "/goal-icons/mine_mob_spawner/null/icon.webp"
@@ -2345,9 +2345,9 @@
       "path": "/goal-icons/get_it_spreads_advancement/null/icon.webp"
     }
   ],
-  "Obtain \"Uh Oh\" Advancement": [
+  "Obtain \"Uh-Oh\" Advancement": [
     {
-      "label": "Obtain \"Uh Oh\" Advancement",
+      "label": "Obtain \"Uh-Oh\" Advancement",
       "path": "/goal-icons/ignite_tnt_sulfur_cube/null/icon.webp"
     }
   ],
